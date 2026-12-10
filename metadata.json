@@ -1,0 +1,6 @@
+{
+  "name": "RANGAT — Colorful Contemporary Apparel Store",
+  "description": "Vibrant, modern direct-to-consumer clothing brand storefront with interactive product catalog, shopping bag, checkout, order tracking, and Seller Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
